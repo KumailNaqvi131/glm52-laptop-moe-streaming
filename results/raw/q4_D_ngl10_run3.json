@@ -1,0 +1,1691 @@
+{
+  "tag": "q4_D_ngl10_run3",
+  "when": "2026-12-15 10:22:24",
+  "command": [
+    "D:\\glm_5.2\\llama.cpp\\llama-completion.exe",
+    "-no-cnv",
+    "-m",
+    "D:\\models\\GLM-5.2-GGUF\\UD-Q4_K_M\\GLM-5.2-UD-Q4_K_M-00001-of-00011.gguf",
+    "-p",
+    "The capital of France is",
+    "-n",
+    "8",
+    "-c",
+    "4096",
+    "-ngl",
+    "10",
+    "-t",
+    "16",
+    "--temp",
+    "0",
+    "--seed",
+    "0",
+    "-ot",
+    "\\.ffn_(up|down|gate|gate_up)_exps\\.=CPU"
+  ],
+  "model_dir": "D:\\models\\GLM-5.2-GGUF\\UD-Q4_K_M",
+  "model_files": 11,
+  "model_gb": 465.8,
+  "settings": {
+    "tag": "q4_D_ngl10_run3",
+    "model": "D:\\models\\GLM-5.2-GGUF\\UD-Q4_K_M\\GLM-5.2-UD-Q4_K_M-00001-of-00011.gguf",
+    "ngl": 10,
+    "no_cpu_experts": false,
+    "prompt": "The capital of France is",
+    "n_predict": 8,
+    "ctx": 4096,
+    "threads": 16,
+    "extra": "",
+    "dry_run": false
+  },
+  "ram_available_gb_before": 19.75,
+  "gpu_mem_mb_before": 436,
+  "exit_code": 0,
+  "interrupted": false,
+  "wall_s": 311.7,
+  "timings": {
+    "load_ms": 120668.35,
+    "prompt_ms": 47218.27,
+    "prompt_tokens": 5,
+    "eval_ms": 128105.29,
+    "eval_tokens": 7,
+    "total_ms": 175407.42,
+    "s_per_new_token": 18.301,
+    "new_tokens_per_s": 0.0546,
+    "prompt_s": 47.2
+  },
+  "disk_read_gb": {
+    "C_kioxia": 6.38,
+    "D_lexar": 479.48
+  },
+  "peaks": {
+    "proc_rss_gb": 24.73,
+    "ram_available_gb_min": 0.05,
+    "gpu_mem_mb_max": 5812
+  },
+  "generated_head": "Paris. Distance from Paris to Lyon is\n\n5.00.460.223 I common_perf_print:    sampling time =      32.26 ms\n5.00.460.233 I common_perf_print:    samplers time =       4.23 ms /    13 tokens\n5.00.460.251",
+  "paris_check": true,
+  "disk_gb_per_token_processed": {
+    "C_kioxia": 0.53,
+    "D_lexar": 39.96
+  },
+  "samples": [
+    {
+      "t": 0.0,
+      "disk_read_bytes": {
+        "C_kioxia": 99668903424,
+        "D_lexar": 598811583488
+      },
+      "ram_available_gb": 19.74,
+      "gpu_mem_mb": 436,
+      "proc_rss_gb": 0.0,
+      "proc_private_gb": 0.0
+    },
+    {
+      "t": 2.1,
+      "disk_read_bytes": {
+        "C_kioxia": 99672450560,
+        "D_lexar": 598844413952
+      },
+      "ram_available_gb": 19.77,
+      "gpu_mem_mb": 436,
+      "proc_rss_gb": 0.01,
+      "proc_private_gb": 0.0
+    },
+    {
+      "t": 4.1,
+      "disk_read_bytes": {
+        "C_kioxia": 99692640256,
+        "D_lexar": 598934078976
+      },
+      "ram_available_gb": 19.6,
+      "gpu_mem_mb": 436,
+      "proc_rss_gb": 0.24,
+      "proc_private_gb": 0.31
+    },
+    {
+      "t": 6.2,
+      "disk_read_bytes": {
+        "C_kioxia": 99695452672,
+        "D_lexar": 601814405632
+      },
+      "ram_available_gb": 12.74,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.68
+    },
+    {
+      "t": 8.3,
+      "disk_read_bytes": {
+        "C_kioxia": 99695555072,
+        "D_lexar": 606968365568
+      },
+      "ram_available_gb": 10.07,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.68
+    },
+    {
+      "t": 10.4,
+      "disk_read_bytes": {
+        "C_kioxia": 99714629632,
+        "D_lexar": 611938025984
+      },
+      "ram_available_gb": 12.28,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.68
+    },
+    {
+      "t": 12.5,
+      "disk_read_bytes": {
+        "C_kioxia": 99717400064,
+        "D_lexar": 616863121920
+      },
+      "ram_available_gb": 16.95,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.68
+    },
+    {
+      "t": 14.5,
+      "disk_read_bytes": {
+        "C_kioxia": 99737930240,
+        "D_lexar": 621587132928
+      },
+      "ram_available_gb": 14.01,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.76
+    },
+    {
+      "t": 16.6,
+      "disk_read_bytes": {
+        "C_kioxia": 99738296320,
+        "D_lexar": 626627965440
+      },
+      "ram_available_gb": 5.97,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.76
+    },
+    {
+      "t": 18.7,
+      "disk_read_bytes": {
+        "C_kioxia": 99757250048,
+        "D_lexar": 631521604096
+      },
+      "ram_available_gb": 10.81,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.76
+    },
+    {
+      "t": 20.8,
+      "disk_read_bytes": {
+        "C_kioxia": 99757427712,
+        "D_lexar": 636409016832
+      },
+      "ram_available_gb": 15.39,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.76
+    },
+    {
+      "t": 22.9,
+      "disk_read_bytes": {
+        "C_kioxia": 99758078976,
+        "D_lexar": 641270006272
+      },
+      "ram_available_gb": 19.68,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.85
+    },
+    {
+      "t": 24.9,
+      "disk_read_bytes": {
+        "C_kioxia": 99767779328,
+        "D_lexar": 645996405248
+      },
+      "ram_available_gb": 4.69,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.85
+    },
+    {
+      "t": 27.0,
+      "disk_read_bytes": {
+        "C_kioxia": 99790501888,
+        "D_lexar": 650916905472
+      },
+      "ram_available_gb": 9.09,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.85
+    },
+    {
+      "t": 29.1,
+      "disk_read_bytes": {
+        "C_kioxia": 99793756160,
+        "D_lexar": 655746646528
+      },
+      "ram_available_gb": 13.62,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.85
+    },
+    {
+      "t": 31.1,
+      "disk_read_bytes": {
+        "C_kioxia": 99794114048,
+        "D_lexar": 660570096128
+      },
+      "ram_available_gb": 18.18,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.85
+    },
+    {
+      "t": 33.2,
+      "disk_read_bytes": {
+        "C_kioxia": 99794929152,
+        "D_lexar": 665019458048
+      },
+      "ram_available_gb": 10.09,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.94
+    },
+    {
+      "t": 35.3,
+      "disk_read_bytes": {
+        "C_kioxia": 99818323968,
+        "D_lexar": 670232125952
+      },
+      "ram_available_gb": 7.28,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.94
+    },
+    {
+      "t": 37.3,
+      "disk_read_bytes": {
+        "C_kioxia": 99821050880,
+        "D_lexar": 675124519424
+      },
+      "ram_available_gb": 11.86,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.94
+    },
+    {
+      "t": 39.4,
+      "disk_read_bytes": {
+        "C_kioxia": 99821181952,
+        "D_lexar": 679993057792
+      },
+      "ram_available_gb": 16.47,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 0.94
+    },
+    {
+      "t": 41.4,
+      "disk_read_bytes": {
+        "C_kioxia": 99821698048,
+        "D_lexar": 684731748864
+      },
+      "ram_available_gb": 16.29,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.03
+    },
+    {
+      "t": 43.5,
+      "disk_read_bytes": {
+        "C_kioxia": 99822232064,
+        "D_lexar": 689622667776
+      },
+      "ram_available_gb": 0.51,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.03
+    },
+    {
+      "t": 45.6,
+      "disk_read_bytes": {
+        "C_kioxia": 99836497920,
+        "D_lexar": 694546321920
+      },
+      "ram_available_gb": 10.16,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.03
+    },
+    {
+      "t": 47.7,
+      "disk_read_bytes": {
+        "C_kioxia": 99852742656,
+        "D_lexar": 699480003072
+      },
+      "ram_available_gb": 14.79,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.03
+    },
+    {
+      "t": 49.8,
+      "disk_read_bytes": {
+        "C_kioxia": 99886588416,
+        "D_lexar": 704302666240
+      },
+      "ram_available_gb": 19.35,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.03
+    },
+    {
+      "t": 51.8,
+      "disk_read_bytes": {
+        "C_kioxia": 99901799936,
+        "D_lexar": 708628867072
+      },
+      "ram_available_gb": 6.64,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.12
+    },
+    {
+      "t": 53.9,
+      "disk_read_bytes": {
+        "C_kioxia": 99960785408,
+        "D_lexar": 713948260352
+      },
+      "ram_available_gb": 8.26,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.12
+    },
+    {
+      "t": 56.0,
+      "disk_read_bytes": {
+        "C_kioxia": 100011030016,
+        "D_lexar": 718886005248
+      },
+      "ram_available_gb": 12.9,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.12
+    },
+    {
+      "t": 58.0,
+      "disk_read_bytes": {
+        "C_kioxia": 100011246592,
+        "D_lexar": 723747858944
+      },
+      "ram_available_gb": 17.49,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.12
+    },
+    {
+      "t": 60.1,
+      "disk_read_bytes": {
+        "C_kioxia": 100014423040,
+        "D_lexar": 728227472384
+      },
+      "ram_available_gb": 11.5,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.21
+    },
+    {
+      "t": 62.2,
+      "disk_read_bytes": {
+        "C_kioxia": 100032610816,
+        "D_lexar": 733358285824
+      },
+      "ram_available_gb": 6.76,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.21
+    },
+    {
+      "t": 64.3,
+      "disk_read_bytes": {
+        "C_kioxia": 100036230144,
+        "D_lexar": 738305926144
+      },
+      "ram_available_gb": 11.51,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.21
+    },
+    {
+      "t": 66.3,
+      "disk_read_bytes": {
+        "C_kioxia": 100036556800,
+        "D_lexar": 743185474560
+      },
+      "ram_available_gb": 16.12,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.21
+    },
+    {
+      "t": 68.4,
+      "disk_read_bytes": {
+        "C_kioxia": 100038452736,
+        "D_lexar": 747913044992
+      },
+      "ram_available_gb": 16.81,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.3
+    },
+    {
+      "t": 70.4,
+      "disk_read_bytes": {
+        "C_kioxia": 100083215872,
+        "D_lexar": 752851575808
+      },
+      "ram_available_gb": 1.57,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.3
+    },
+    {
+      "t": 72.5,
+      "disk_read_bytes": {
+        "C_kioxia": 100121463808,
+        "D_lexar": 757730272256
+      },
+      "ram_available_gb": 9.97,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.3
+    },
+    {
+      "t": 74.6,
+      "disk_read_bytes": {
+        "C_kioxia": 100124437504,
+        "D_lexar": 762628498432
+      },
+      "ram_available_gb": 14.59,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.3
+    },
+    {
+      "t": 76.7,
+      "disk_read_bytes": {
+        "C_kioxia": 100125114880,
+        "D_lexar": 767451948032
+      },
+      "ram_available_gb": 19.14,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.3
+    },
+    {
+      "t": 78.7,
+      "disk_read_bytes": {
+        "C_kioxia": 100157002240,
+        "D_lexar": 771923301376
+      },
+      "ram_available_gb": 6.5,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.38
+    },
+    {
+      "t": 80.8,
+      "disk_read_bytes": {
+        "C_kioxia": 100225425408,
+        "D_lexar": 777158644736
+      },
+      "ram_available_gb": 8.56,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.38
+    },
+    {
+      "t": 82.9,
+      "disk_read_bytes": {
+        "C_kioxia": 100275818496,
+        "D_lexar": 781902140416
+      },
+      "ram_available_gb": 13.03,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.38
+    },
+    {
+      "t": 84.9,
+      "disk_read_bytes": {
+        "C_kioxia": 100275860480,
+        "D_lexar": 786705994752
+      },
+      "ram_available_gb": 17.56,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.38
+    },
+    {
+      "t": 87.0,
+      "disk_read_bytes": {
+        "C_kioxia": 100276098048,
+        "D_lexar": 791180071936
+      },
+      "ram_available_gb": 11.76,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.43
+    },
+    {
+      "t": 89.1,
+      "disk_read_bytes": {
+        "C_kioxia": 100276627456,
+        "D_lexar": 796179354624
+      },
+      "ram_available_gb": 6.58,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.43
+    },
+    {
+      "t": 91.1,
+      "disk_read_bytes": {
+        "C_kioxia": 100295626752,
+        "D_lexar": 800971019264
+      },
+      "ram_available_gb": 11.09,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.43
+    },
+    {
+      "t": 93.2,
+      "disk_read_bytes": {
+        "C_kioxia": 100301305344,
+        "D_lexar": 805795845120
+      },
+      "ram_available_gb": 15.65,
+      "gpu_mem_mb": 518,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 1.43
+    },
+    {
+      "t": 95.3,
+      "disk_read_bytes": {
+        "C_kioxia": 100301760000,
+        "D_lexar": 810220430336
+      },
+      "ram_available_gb": 19.83,
+      "gpu_mem_mb": 1926,
+      "proc_rss_gb": 0.42,
+      "proc_private_gb": 3.9
+    },
+    {
+      "t": 97.4,
+      "disk_read_bytes": {
+        "C_kioxia": 100302231040,
+        "D_lexar": 811419845632
+      },
+      "ram_available_gb": 18.73,
+      "gpu_mem_mb": 3036,
+      "proc_rss_gb": 1.57,
+      "proc_private_gb": 3.9
+    },
+    {
+      "t": 99.4,
+      "disk_read_bytes": {
+        "C_kioxia": 100304051712,
+        "D_lexar": 813378520064
+      },
+      "ram_available_gb": 15.76,
+      "gpu_mem_mb": 5802,
+      "proc_rss_gb": 4.6,
+      "proc_private_gb": 7.39
+    },
+    {
+      "t": 101.5,
+      "disk_read_bytes": {
+        "C_kioxia": 100304303104,
+        "D_lexar": 817151751168
+      },
+      "ram_available_gb": 12.25,
+      "gpu_mem_mb": 5802,
+      "proc_rss_gb": 8.11,
+      "proc_private_gb": 7.39
+    },
+    {
+      "t": 103.6,
+      "disk_read_bytes": {
+        "C_kioxia": 100305323008,
+        "D_lexar": 820958609408
+      },
+      "ram_available_gb": 8.71,
+      "gpu_mem_mb": 5802,
+      "proc_rss_gb": 11.6,
+      "proc_private_gb": 7.39
+    },
+    {
+      "t": 105.6,
+      "disk_read_bytes": {
+        "C_kioxia": 100306856448,
+        "D_lexar": 824678412288
+      },
+      "ram_available_gb": 5.25,
+      "gpu_mem_mb": 5802,
+      "proc_rss_gb": 15.13,
+      "proc_private_gb": 7.39
+    },
+    {
+      "t": 107.7,
+      "disk_read_bytes": {
+        "C_kioxia": 100307874304,
+        "D_lexar": 828323549184
+      },
+      "ram_available_gb": 1.97,
+      "gpu_mem_mb": 5802,
+      "proc_rss_gb": 18.37,
+      "proc_private_gb": 7.39
+    },
+    {
+      "t": 109.8,
+      "disk_read_bytes": {
+        "C_kioxia": 100312067584,
+        "D_lexar": 830811328512
+      },
+      "ram_available_gb": 0.43,
+      "gpu_mem_mb": 5802,
+      "proc_rss_gb": 19.6,
+      "proc_private_gb": 7.39
+    },
+    {
+      "t": 111.9,
+      "disk_read_bytes": {
+        "C_kioxia": 100337654272,
+        "D_lexar": 834276646912
+      },
+      "ram_available_gb": 0.48,
+      "gpu_mem_mb": 5802,
+      "proc_rss_gb": 19.53,
+      "proc_private_gb": 7.39
+    },
+    {
+      "t": 114.0,
+      "disk_read_bytes": {
+        "C_kioxia": 100339589120,
+        "D_lexar": 835460354048
+      },
+      "ram_available_gb": 0.48,
+      "gpu_mem_mb": 5802,
+      "proc_rss_gb": 19.62,
+      "proc_private_gb": 7.39
+    },
+    {
+      "t": 116.1,
+      "disk_read_bytes": {
+        "C_kioxia": 100340453376,
+        "D_lexar": 839272861696
+      },
+      "ram_available_gb": 0.48,
+      "gpu_mem_mb": 5802,
+      "proc_rss_gb": 19.64,
+      "proc_private_gb": 7.39
+    },
+    {
+      "t": 118.1,
+      "disk_read_bytes": {
+        "C_kioxia": 100342182912,
+        "D_lexar": 843041869824
+      },
+      "ram_available_gb": 0.16,
+      "gpu_mem_mb": 5802,
+      "proc_rss_gb": 20.12,
+      "proc_private_gb": 7.39
+    },
+    {
+      "t": 120.2,
+      "disk_read_bytes": {
+        "C_kioxia": 100344846848,
+        "D_lexar": 846821621760
+      },
+      "ram_available_gb": 0.16,
+      "gpu_mem_mb": 5802,
+      "proc_rss_gb": 20.16,
+      "proc_private_gb": 7.39
+    },
+    {
+      "t": 122.3,
+      "disk_read_bytes": {
+        "C_kioxia": 100346699776,
+        "D_lexar": 850521780224
+      },
+      "ram_available_gb": 0.16,
+      "gpu_mem_mb": 5802,
+      "proc_rss_gb": 20.21,
+      "proc_private_gb": 7.39
+    },
+    {
+      "t": 124.4,
+      "disk_read_bytes": {
+        "C_kioxia": 100350709248,
+        "D_lexar": 853679620096
+      },
+      "ram_available_gb": 0.16,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 20.25,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 126.4,
+      "disk_read_bytes": {
+        "C_kioxia": 100352161792,
+        "D_lexar": 856396203008
+      },
+      "ram_available_gb": 0.16,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 20.24,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 128.5,
+      "disk_read_bytes": {
+        "C_kioxia": 100352564736,
+        "D_lexar": 860166181888
+      },
+      "ram_available_gb": 0.16,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 20.31,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 130.6,
+      "disk_read_bytes": {
+        "C_kioxia": 100381066240,
+        "D_lexar": 863558091776
+      },
+      "ram_available_gb": 0.05,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 23.47,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 132.9,
+      "disk_read_bytes": {
+        "C_kioxia": 100499109888,
+        "D_lexar": 864137650176
+      },
+      "ram_available_gb": 1.41,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 23.68,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 135.0,
+      "disk_read_bytes": {
+        "C_kioxia": 100561580544,
+        "D_lexar": 865099837440
+      },
+      "ram_available_gb": 0.69,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.28,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 137.1,
+      "disk_read_bytes": {
+        "C_kioxia": 100626299904,
+        "D_lexar": 867118780416
+      },
+      "ram_available_gb": 0.49,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.54,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 139.1,
+      "disk_read_bytes": {
+        "C_kioxia": 100713214464,
+        "D_lexar": 870486941696
+      },
+      "ram_available_gb": 0.48,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.48,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 141.2,
+      "disk_read_bytes": {
+        "C_kioxia": 100758033408,
+        "D_lexar": 874113798144
+      },
+      "ram_available_gb": 0.48,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.43,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 143.3,
+      "disk_read_bytes": {
+        "C_kioxia": 100857490944,
+        "D_lexar": 877656440832
+      },
+      "ram_available_gb": 0.16,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.73,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 145.4,
+      "disk_read_bytes": {
+        "C_kioxia": 100892882432,
+        "D_lexar": 881425866752
+      },
+      "ram_available_gb": 0.16,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.7,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 147.5,
+      "disk_read_bytes": {
+        "C_kioxia": 100952750592,
+        "D_lexar": 884852387840
+      },
+      "ram_available_gb": 0.16,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.7,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 149.6,
+      "disk_read_bytes": {
+        "C_kioxia": 101000774144,
+        "D_lexar": 888359313408
+      },
+      "ram_available_gb": 0.16,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.66,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 151.6,
+      "disk_read_bytes": {
+        "C_kioxia": 101046983168,
+        "D_lexar": 890327015424
+      },
+      "ram_available_gb": 0.16,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.64,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 153.7,
+      "disk_read_bytes": {
+        "C_kioxia": 101072532480,
+        "D_lexar": 891996618752
+      },
+      "ram_available_gb": 0.2,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.67,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 155.8,
+      "disk_read_bytes": {
+        "C_kioxia": 101109148672,
+        "D_lexar": 895615496192
+      },
+      "ram_available_gb": 0.15,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.64,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 157.9,
+      "disk_read_bytes": {
+        "C_kioxia": 101131631616,
+        "D_lexar": 899138768896
+      },
+      "ram_available_gb": 0.15,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.63,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 159.9,
+      "disk_read_bytes": {
+        "C_kioxia": 101162641920,
+        "D_lexar": 902844162048
+      },
+      "ram_available_gb": 0.15,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.6,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 162.0,
+      "disk_read_bytes": {
+        "C_kioxia": 101177271296,
+        "D_lexar": 906326130688
+      },
+      "ram_available_gb": 0.15,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.58,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 164.1,
+      "disk_read_bytes": {
+        "C_kioxia": 101191297536,
+        "D_lexar": 910000427008
+      },
+      "ram_available_gb": 0.15,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.57,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 166.1,
+      "disk_read_bytes": {
+        "C_kioxia": 101199264256,
+        "D_lexar": 913522642944
+      },
+      "ram_available_gb": 0.15,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.58,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 168.2,
+      "disk_read_bytes": {
+        "C_kioxia": 101221129216,
+        "D_lexar": 914436247552
+      },
+      "ram_available_gb": 0.15,
+      "gpu_mem_mb": 5810,
+      "proc_rss_gb": 24.55,
+      "proc_private_gb": 7.54
+    },
+    {
+      "t": 170.3,
+      "disk_read_bytes": {
+        "C_kioxia": 101245758464,
+        "D_lexar": 916429078528
+      },
+      "ram_available_gb": 0.15,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.6,
+      "proc_private_gb": 7.55
+    },
+    {
+      "t": 172.4,
+      "disk_read_bytes": {
+        "C_kioxia": 101283419136,
+        "D_lexar": 919975227392
+      },
+      "ram_available_gb": 0.15,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.58,
+      "proc_private_gb": 7.55
+    },
+    {
+      "t": 174.5,
+      "disk_read_bytes": {
+        "C_kioxia": 101292833280,
+        "D_lexar": 923260714496
+      },
+      "ram_available_gb": 0.15,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.57,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 176.6,
+      "disk_read_bytes": {
+        "C_kioxia": 101472394752,
+        "D_lexar": 926620232192
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.45,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 178.6,
+      "disk_read_bytes": {
+        "C_kioxia": 101557573120,
+        "D_lexar": 930057296384
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.41,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 180.7,
+      "disk_read_bytes": {
+        "C_kioxia": 101603355648,
+        "D_lexar": 933524097536
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.39,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 182.8,
+      "disk_read_bytes": {
+        "C_kioxia": 101614674432,
+        "D_lexar": 936919464448
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.38,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 184.8,
+      "disk_read_bytes": {
+        "C_kioxia": 101730723328,
+        "D_lexar": 937103223296
+      },
+      "ram_available_gb": 0.29,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.36,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 186.9,
+      "disk_read_bytes": {
+        "C_kioxia": 101864195072,
+        "D_lexar": 940029602304
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.31,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 189.0,
+      "disk_read_bytes": {
+        "C_kioxia": 101898115072,
+        "D_lexar": 943542864384
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.31,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 191.1,
+      "disk_read_bytes": {
+        "C_kioxia": 101906251264,
+        "D_lexar": 946908035584
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.3,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 193.2,
+      "disk_read_bytes": {
+        "C_kioxia": 101963165696,
+        "D_lexar": 949715659264
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.27,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 195.2,
+      "disk_read_bytes": {
+        "C_kioxia": 102036349952,
+        "D_lexar": 950899906560
+      },
+      "ram_available_gb": 0.24,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.29,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 197.3,
+      "disk_read_bytes": {
+        "C_kioxia": 102060811264,
+        "D_lexar": 953975903232
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.31,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 199.4,
+      "disk_read_bytes": {
+        "C_kioxia": 102103689216,
+        "D_lexar": 957204911104
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.33,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 201.4,
+      "disk_read_bytes": {
+        "C_kioxia": 102140116480,
+        "D_lexar": 960085230592
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.31,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 203.5,
+      "disk_read_bytes": {
+        "C_kioxia": 102147669504,
+        "D_lexar": 960882881536
+      },
+      "ram_available_gb": 0.25,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.33,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 205.6,
+      "disk_read_bytes": {
+        "C_kioxia": 102170543104,
+        "D_lexar": 963395191808
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.36,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 207.7,
+      "disk_read_bytes": {
+        "C_kioxia": 102207167488,
+        "D_lexar": 966671860736
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.34,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 209.8,
+      "disk_read_bytes": {
+        "C_kioxia": 102217399296,
+        "D_lexar": 969788441600
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.34,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 211.9,
+      "disk_read_bytes": {
+        "C_kioxia": 102251037184,
+        "D_lexar": 972533756416
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.34,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 213.9,
+      "disk_read_bytes": {
+        "C_kioxia": 102376525312,
+        "D_lexar": 975792521728
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.31,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 216.0,
+      "disk_read_bytes": {
+        "C_kioxia": 102404110336,
+        "D_lexar": 976068608512
+      },
+      "ram_available_gb": 0.29,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.31,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 218.1,
+      "disk_read_bytes": {
+        "C_kioxia": 102415848960,
+        "D_lexar": 977669210624
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.34,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 220.2,
+      "disk_read_bytes": {
+        "C_kioxia": 102423772160,
+        "D_lexar": 979845829120
+      },
+      "ram_available_gb": 0.27,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.36,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 222.2,
+      "disk_read_bytes": {
+        "C_kioxia": 102428582400,
+        "D_lexar": 983187083776
+      },
+      "ram_available_gb": 0.27,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.35,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 224.3,
+      "disk_read_bytes": {
+        "C_kioxia": 102433814528,
+        "D_lexar": 986083418624
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.35,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 226.4,
+      "disk_read_bytes": {
+        "C_kioxia": 102468980224,
+        "D_lexar": 988964872704
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.32,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 228.5,
+      "disk_read_bytes": {
+        "C_kioxia": 102472385536,
+        "D_lexar": 991970234368
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.33,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 230.6,
+      "disk_read_bytes": {
+        "C_kioxia": 102478821888,
+        "D_lexar": 993079750656
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.34,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 232.6,
+      "disk_read_bytes": {
+        "C_kioxia": 102485119488,
+        "D_lexar": 994566274048
+      },
+      "ram_available_gb": 0.25,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.35,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 234.7,
+      "disk_read_bytes": {
+        "C_kioxia": 102633462272,
+        "D_lexar": 995834104832
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.29,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 236.8,
+      "disk_read_bytes": {
+        "C_kioxia": 102801374208,
+        "D_lexar": 999212342272
+      },
+      "ram_available_gb": 0.25,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.27,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 238.9,
+      "disk_read_bytes": {
+        "C_kioxia": 102826030592,
+        "D_lexar": 1001911716864
+      },
+      "ram_available_gb": 0.26,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.26,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 241.0,
+      "disk_read_bytes": {
+        "C_kioxia": 103112304128,
+        "D_lexar": 1004974533632
+      },
+      "ram_available_gb": 0.25,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.07,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 243.1,
+      "disk_read_bytes": {
+        "C_kioxia": 103145417216,
+        "D_lexar": 1008236424192
+      },
+      "ram_available_gb": 0.25,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.06,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 245.1,
+      "disk_read_bytes": {
+        "C_kioxia": 103193273856,
+        "D_lexar": 1009932844032
+      },
+      "ram_available_gb": 0.2,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 24.07,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 247.2,
+      "disk_read_bytes": {
+        "C_kioxia": 103664546304,
+        "D_lexar": 1010072976384
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.89,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 249.4,
+      "disk_read_bytes": {
+        "C_kioxia": 104101300224,
+        "D_lexar": 1012415379968
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.62,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 251.4,
+      "disk_read_bytes": {
+        "C_kioxia": 104813562368,
+        "D_lexar": 1015746804224
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.3,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 253.6,
+      "disk_read_bytes": {
+        "C_kioxia": 104833965056,
+        "D_lexar": 1018982550016
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.36,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 255.6,
+      "disk_read_bytes": {
+        "C_kioxia": 104840675840,
+        "D_lexar": 1021939902976
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.37,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 257.7,
+      "disk_read_bytes": {
+        "C_kioxia": 104989933568,
+        "D_lexar": 1024864905728
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.28,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 259.8,
+      "disk_read_bytes": {
+        "C_kioxia": 105070669824,
+        "D_lexar": 1027259030016
+      },
+      "ram_available_gb": 0.16,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.25,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 261.9,
+      "disk_read_bytes": {
+        "C_kioxia": 105244705792,
+        "D_lexar": 1028382472704
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.11,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 264.0,
+      "disk_read_bytes": {
+        "C_kioxia": 105421006848,
+        "D_lexar": 1032031238656
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.21,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 266.1,
+      "disk_read_bytes": {
+        "C_kioxia": 105443244544,
+        "D_lexar": 1034223597568
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.24,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 268.2,
+      "disk_read_bytes": {
+        "C_kioxia": 105458570240,
+        "D_lexar": 1037548259328
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.24,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 270.3,
+      "disk_read_bytes": {
+        "C_kioxia": 105486592000,
+        "D_lexar": 1040801282048
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.28,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 272.4,
+      "disk_read_bytes": {
+        "C_kioxia": 105499516416,
+        "D_lexar": 1043909199872
+      },
+      "ram_available_gb": 0.18,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.32,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 274.4,
+      "disk_read_bytes": {
+        "C_kioxia": 105527682560,
+        "D_lexar": 1045541709824
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.34,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 276.5,
+      "disk_read_bytes": {
+        "C_kioxia": 105533791744,
+        "D_lexar": 1046537230336
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.32,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 278.6,
+      "disk_read_bytes": {
+        "C_kioxia": 105596036608,
+        "D_lexar": 1049986271232
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.29,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 280.6,
+      "disk_read_bytes": {
+        "C_kioxia": 105646777344,
+        "D_lexar": 1053160720384
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.23,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 282.8,
+      "disk_read_bytes": {
+        "C_kioxia": 105660450304,
+        "D_lexar": 1056027149824
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.41,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 284.8,
+      "disk_read_bytes": {
+        "C_kioxia": 105666491904,
+        "D_lexar": 1059342935552
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.41,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 286.9,
+      "disk_read_bytes": {
+        "C_kioxia": 105670622208,
+        "D_lexar": 1062714316288
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.41,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 289.0,
+      "disk_read_bytes": {
+        "C_kioxia": 105676112384,
+        "D_lexar": 1063644669440
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.42,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 291.1,
+      "disk_read_bytes": {
+        "C_kioxia": 105679337472,
+        "D_lexar": 1066144388608
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.45,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 293.2,
+      "disk_read_bytes": {
+        "C_kioxia": 105682411520,
+        "D_lexar": 1068356691456
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.47,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 295.2,
+      "disk_read_bytes": {
+        "C_kioxia": 105712422400,
+        "D_lexar": 1069900449280
+      },
+      "ram_available_gb": 0.17,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.38,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 297.4,
+      "disk_read_bytes": {
+        "C_kioxia": 105880820224,
+        "D_lexar": 1073259161088
+      },
+      "ram_available_gb": 0.21,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.22,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 299.4,
+      "disk_read_bytes": {
+        "C_kioxia": 105915037696,
+        "D_lexar": 1076627473920
+      },
+      "ram_available_gb": 0.2,
+      "gpu_mem_mb": 5812,
+      "proc_rss_gb": 23.21,
+      "proc_private_gb": 7.58
+    },
+    {
+      "t": 301.5,
+      "disk_read_bytes": {
+        "C_kioxia": 105946614784,
+        "D_lexar": 1078262124544
+      },
+      "ram_available_gb": 4.43,
+      "gpu_mem_mb": 528,
+      "proc_rss_gb": 18.83,
+      "proc_private_gb": 1.75
+    },
+    {
+      "t": 303.6,
+      "disk_read_bytes": {
+        "C_kioxia": 105953991168,
+        "D_lexar": 1078262124544
+      },
+      "ram_available_gb": 20.11,
+      "gpu_mem_mb": 528,
+      "proc_rss_gb": 3.27,
+      "proc_private_gb": 1.31
+    }
+  ]
+}

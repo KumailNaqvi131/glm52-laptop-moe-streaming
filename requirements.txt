@@ -1,0 +1,41 @@
+# GLM-5.2 (744B) on one RTX 4060 Laptop - Python requirements for the `glm` conda env
+#
+# Setup (Windows, Anaconda Prompt or PowerShell with conda):
+#   conda create -n glm python=3.12 -y
+#   conda activate glm
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cu132
+#   pip install -r requirements.txt
+#   python check_env.py
+#
+# Lower bounds only. After install, record exact versions for the write-up:
+#   pip freeze > requirements.lock.txt
+#
+# PyTorch is installed FIRST, on its own, from the CUDA 13.2 wheel index (command above).
+# On Windows, plain `pip install torch` gets a CPU-only build from PyPI.
+# PyTorch 2.15 ships no CUDA 12.x wheels. RTX 4060 Laptop = Ada, sm_89; driver 610.91 is fine.
+
+# ---- Phase 1: machine inventory and benchmarks (phase1_bench.py) ----
+psutil>=5.9            # RAM size, core count
+numpy>=2.0             # RAM bandwidth test, later all array work
+torch>=2.15            # already installed from the cu132 index; pip keeps that build
+
+# ---- Download: model weights from Hugging Face ----
+huggingface_hub>=0.34  # provides the `hf download` command (with hf_xet for fast transfers)
+
+# ---- Phase 2: llama.cpp reference baseline ----
+# llama.cpp itself is a separate program, not a pip package (see setup notes).
+gguf>=0.17             # read GGUF metadata and tensor layout from Python
+
+# ---- Phase 3: custom engine (glm_run.py) ----
+transformers>=5.4      # GLM-5.2 config (glm_moe_dsa) and tokenizer
+tokenizers>=0.21
+jinja2>=3.1            # GLM chat template
+safetensors>=0.5       # repacked expert / always-on weight files
+
+# ---- Phase 4: placement, cache simulator, routing-log analysis ----
+pandas>=2.2
+matplotlib>=3.9
+
+# ---- Phase 5-6: prefetch, MTP, precision and quality metrics ----
+# No new packages: KL divergence, perplexity and agreement are computed with torch.
+tqdm>=4.66             # progress bars for long passes

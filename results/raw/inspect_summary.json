@@ -1,0 +1,3 @@
+{"_source":"transcribed from printed output, 15 Dec 2026",
+"UD-IQ2_M":{"files":6,"tensors":1809,"cat":{"routed_experts":222.87,"attention":10.51,"shared_expert":2.11,"embed_output":1.19,"dsa_indexer":0.83,"dense_ffn":0.50,"router":0.48,"mtp_nextn":0.08,"norms":0.00},"always_on":15.62,"expert_mb":[11.3,13.2,14.7],"expert_gb_tok":6.86},
+"UD-Q4_K_M":{"files":11,"tensors":1809,"cat":{"routed_experts":445.01,"attention":13.85,"shared_expert":3.05,"embed_output":1.79,"dsa_indexer":0.83,"dense_ffn":0.72,"router":0.48,"mtp_nextn":0.08,"norms":0.00},"always_on":20.73,"expert_mb":[22.8,24.5],"expert_gb_tok":13.72}}

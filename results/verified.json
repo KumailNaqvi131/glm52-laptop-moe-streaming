@@ -1,0 +1,273 @@
+{
+  "phase1": {
+    "pcie_pinned_gbs": 11.51,
+    "pcie_pageable_gbs": 9.66,
+    "ram_copy_1thr_gbs": 31.0,
+    "seq_write_D_mbs": 1177,
+    "buffered_sustained_mean_mbs": 6065,
+    "gpu": "RTX 4060 Laptop 8188 MiB, PCIe gen4 x8 max",
+    "cpu": "13th Gen Intel(R) Core(TM) i9-13900HX",
+    "ram_gb": 31.7
+  },
+  "phase1b": {
+    "D_22MB_2to16thr_mean_mbs": 2270,
+    "C_22MB_2to8thr_mean_mbs": 2406,
+    "both_8plus8_mbs": 4644,
+    "both_16plus16_mbs": 3232,
+    "C_drop_8to16thr_large_reads_mbs": [
+      1657,
+      1606,
+      1595
+    ],
+    "D_sustained_3min_mbs": [
+      2219,
+      2243
+    ],
+    "C_sustained_3min_mbs": [
+      2004,
+      2401
+    ]
+  },
+  "llama_cpp_runs": {
+    "A3": {
+      "file": "q4_D_ngl10_run3.json",
+      "ngl": 10,
+      "n_predict": 8,
+      "eval_tokens": 7,
+      "s_per_token": 18.3,
+      "tok_per_s": 0.0546,
+      "load_s": 120.7,
+      "prompt_s": 47.2,
+      "model_gb": 465.8,
+      "vram_peak_gb": 5.68,
+      "ram_free_min_gb": 0.05,
+      "rss_peak_gb": 24.73,
+      "D_read_total_gb": 479.48,
+      "phases": {
+        "load": {
+          "gb": 248.0,
+          "gbs": 2.06
+        },
+        "prompt": {
+          "gb": 67.6,
+          "gbs": 1.41
+        },
+        "gen": {
+          "gb": 155.5,
+          "gbs": 1.22,
+          "gb_per_token": 22.21
+        }
+      },
+      "output": "Paris. Distance from Paris to Lyon is",
+      "paris": true,
+      "read_vs_expert_need": 1.62
+    },
+    "A4": {
+      "file": "q4_D_ngl14.json",
+      "ngl": 14,
+      "n_predict": 8,
+      "eval_tokens": 7,
+      "s_per_token": 18.01,
+      "tok_per_s": 0.0555,
+      "load_s": 129.9,
+      "prompt_s": 41.4,
+      "model_gb": 465.8,
+      "vram_peak_gb": 6.58,
+      "ram_free_min_gb": 0.0,
+      "rss_peak_gb": 24.31,
+      "D_read_total_gb": 494.62,
+      "phases": {
+        "load": {
+          "gb": 272.4,
+          "gbs": 2.09
+        },
+        "prompt": {
+          "gb": 64.4,
+          "gbs": 1.54
+        },
+        "gen": {
+          "gb": 152.7,
+          "gbs": 1.22,
+          "gb_per_token": 21.81
+        }
+      },
+      "output": "Paris. Distance from Paris to Lyon is",
+      "paris": true,
+      "read_vs_expert_need": 1.59
+    },
+    "B1": {
+      "file": "q2_D_ngl14.json",
+      "ngl": 14,
+      "n_predict": 8,
+      "eval_tokens": 7,
+      "s_per_token": 3.94,
+      "tok_per_s": 0.2536,
+      "load_s": 58.8,
+      "prompt_s": 23.3,
+      "model_gb": 238.6,
+      "vram_peak_gb": 5.15,
+      "ram_free_min_gb": 0.0,
+      "rss_peak_gb": 23.76,
+      "D_read_total_gb": 189.83,
+      "phases": {
+        "load": {
+          "gb": 122.5,
+          "gbs": 2.11
+        },
+        "prompt": {
+          "gb": 26.8,
+          "gbs": 1.16
+        },
+        "gen": {
+          "gb": 37.6,
+          "gbs": 1.29,
+          "gb_per_token": 5.37
+        }
+      },
+      "output": "Paris. Distance from Paris to Toulouse",
+      "paris": true,
+      "read_vs_expert_need": 0.78
+    },
+    "B2": {
+      "file": "q2_D_ngl20_n32.json",
+      "ngl": 20,
+      "n_predict": 32,
+      "eval_tokens": 31,
+      "s_per_token": 4.2,
+      "tok_per_s": 0.2381,
+      "load_s": 67.6,
+      "prompt_s": 20.9,
+      "model_gb": 238.6,
+      "vram_peak_gb": 6.17,
+      "ram_free_min_gb": 0.12,
+      "rss_peak_gb": 23.55,
+      "D_read_total_gb": 294.8,
+      "phases": {
+        "load": {
+          "gb": 144.6,
+          "gbs": 2.11
+        },
+        "prompt": {
+          "gb": 28.9,
+          "gbs": 1.4
+        },
+        "gen": {
+          "gb": 120.9,
+          "gbs": 0.94,
+          "gb_per_token": 3.9
+        }
+      },
+      "output": "Paris. Distance from Paris to Toulouse is approximately 588 kilometers and to Lyon is approximately 391 kilometers .There are some more cities like Bordeaux,",
+      "paris": true,
+      "read_vs_expert_need": 0.57
+    }
+  },
+  "layout": {
+    "_source": "transcribed from printed output, 15 Dec 2026",
+    "UD-IQ2_M": {
+      "files": 6,
+      "tensors": 1809,
+      "cat": {
+        "routed_experts": 222.87,
+        "attention": 10.51,
+        "shared_expert": 2.11,
+        "embed_output": 1.19,
+        "dsa_indexer": 0.83,
+        "dense_ffn": 0.5,
+        "router": 0.48,
+        "mtp_nextn": 0.08,
+        "norms": 0.0
+      },
+      "always_on": 15.62,
+      "expert_mb": [
+        11.3,
+        13.2,
+        14.7
+      ],
+      "expert_gb_tok": 6.86
+    },
+    "UD-Q4_K_M": {
+      "files": 11,
+      "tensors": 1809,
+      "cat": {
+        "routed_experts": 445.01,
+        "attention": 13.85,
+        "shared_expert": 3.05,
+        "embed_output": 1.79,
+        "dsa_indexer": 0.83,
+        "dense_ffn": 0.72,
+        "router": 0.48,
+        "mtp_nextn": 0.08,
+        "norms": 0.0
+      },
+      "always_on": 20.73,
+      "expert_mb": [
+        22.8,
+        24.5
+      ],
+      "expert_gb_tok": 13.72
+    }
+  },
+  "expert_reads": {
+    "_source": "transcribed from chat message, 15 Dec 2026",
+    "useful_gb_per_token": 6.855,
+    "runs": [
+      [
+        "gguf",
+        4,
+        3.594,
+        1.907
+      ],
+      [
+        "gguf",
+        8,
+        3.12,
+        2.197
+      ],
+      [
+        "gguf",
+        16,
+        3.127,
+        2.192
+      ],
+      [
+        "gguf",
+        32,
+        3.12,
+        2.197
+      ],
+      [
+        "contig",
+        4,
+        3.044,
+        2.252
+      ],
+      [
+        "contig",
+        8,
+        3.043,
+        2.253
+      ],
+      [
+        "contig",
+        16,
+        3.052,
+        2.247
+      ],
+      [
+        "contig",
+        32,
+        3.074,
+        2.23
+      ]
+    ]
+  },
+  "fact_check": {
+    "paris_toulouse_km": 588,
+    "paris_lyon_km": 391,
+    "model_said": {
+      "toulouse": 588,
+      "lyon": 391
+    }
+  }
+}

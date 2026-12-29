@@ -1,0 +1,15 @@
+# model weights and large test files
+*.gguf
+*.bin
+*.safetensors
+# per-run outputs written by the scripts (raw copies used by the paper live in results/raw)
+/runs/
+/layout/
+/bench/
+/env_check.json
+/phase1_results_*.json
+/phase1b_results.json
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
